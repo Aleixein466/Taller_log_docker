@@ -175,7 +175,7 @@ docker compose stop backend-api
 ✔ Detección de fallos
 
 
----
+----
 
 Este sistema demuestra una arquitectura moderna orientada a resiliencia:
 
