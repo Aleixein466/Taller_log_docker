@@ -1,6 +1,3 @@
-
----
-
 # 🚀 Sistema de Procesamiento de Logs Resiliente
 
 <p align="center">
@@ -188,8 +185,6 @@ docker compose stop backend-api
 * 🔹 Persistencia mediante volúmenes
 
 ---
-
-## ✅ Conclusión
 
 Este sistema demuestra una arquitectura moderna orientada a resiliencia:
 
