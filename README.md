@@ -174,15 +174,6 @@ docker compose stop backend-api
 ✔ Monitoreo continuo
 ✔ Detección de fallos
 
----
-
-## 🧪 Buenas Prácticas Implementadas
-
-* 🔹 Uso de Python en modo **unbuffered (`-u`)**
-* 🔹 Imágenes optimizadas con **Alpine Linux**
-* 🔹 Arquitectura desacoplada
-* 🔹 Manejo de fallos independiente
-* 🔹 Persistencia mediante volúmenes
 
 ---
 
